@@ -1,12 +1,12 @@
 doc "Awesome Student Analytics" {
   badges []
-  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
   | > A curated list of resources for student analytics, learning analytics frameworks, educational data mining, early warning systems, and predictive student modeling.
   |
   | Student analytics leverages educational data mining, clickstream tracking, predictive modeling, and learning analytics to understand learner behavior, identify at-risk students, and optimize educational outcomes. This list is intended for educational data scientists, institutional researchers, edtech developers, and academic administrators.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 toc = auto
   section "Learning Analytics Frameworks" {
@@ -47,10 +47,10 @@ toc = auto
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome AI in Education](https://github.com/brandonhimpfen/awesome-ai-in-education) — Intelligent tutoring systems, adaptive learning, and pedagogical AI models.
-    | - [Awesome Online Course Platforms](https://github.com/brandonhimpfen/awesome-online-course-platforms) — Learning management systems, MOOC engines, and digital academies.
-    | - [Awesome Educational Content Creation](https://github.com/brandonhimpfen/awesome-educational-content-creation) — Interactive assessment engines, course design, and instructional tools.
-    | - [Awesome Open Education Resources](https://github.com/brandonhimpfen/awesome-open-education-resources) — Open textbooks, free courseware, and educational search engines.
+    | - [Awesome AI in Education](https://github.com/awelist/awesome-ai-in-education) — Intelligent tutoring systems, adaptive learning, and pedagogical AI models.
+    | - [Awesome Online Course Platforms](https://github.com/awelist/awesome-online-course-platforms) — Learning management systems, MOOC engines, and digital academies.
+    | - [Awesome Educational Content Creation](https://github.com/awelist/awesome-educational-content-creation) — Interactive assessment engines, course design, and instructional tools.
+    | - [Awesome Open Education Resources](https://github.com/awelist/awesome-open-education-resources) — Open textbooks, free courseware, and educational search engines.
   }
 
   section "Contribute" {
